@@ -1,0 +1,13 @@
+# Core
+numpy==1.26.4
+
+# Computer Vision
+opencv-python==4.10.0.84
+mediapipe==0.10.9
+
+# API / Orchestration (future use)
+fastapi==0.115.0
+uvicorn==0.30.6
+
+# Database (future use)
+psycopg2-binary==2.9.9
